@@ -1,1 +1,1 @@
-#
+[Support](https://github.com/ShimizuTheLotus/Tagme_/issues/new?assignees=&labels=&projects=&template=bug_report.md&title=)
