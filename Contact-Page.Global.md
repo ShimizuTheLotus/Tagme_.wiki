@@ -1,1 +1,1 @@
-[Contact](Tagme_Project@outlook.com)
+Tagme_Project@outlook.com
