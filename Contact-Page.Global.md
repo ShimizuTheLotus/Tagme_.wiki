@@ -7,7 +7,7 @@
 
 **Please use English to write, if you used a translator, please keep the original text in the messages.**
 
-- If you have a GitHub account or willing to register one:
+- I have a GitHub account or willing to register one:
   - If you want to give some suggestions: 
   - [I have bug to report](https://github.com/ShimizuTheLotus/Tagme_/issues/new?assignees=&labels=bug+%3Abug%3A&projects=&template=bug_report.yml)
   - If you have something to ask:
